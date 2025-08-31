@@ -18,7 +18,7 @@ int main()
         if (num == a[i])
         {
             
-            cout << "found in" << i << endl;
+            cout << "found in " << i << " index" << endl;
             flg++;
         }
     }

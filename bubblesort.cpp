@@ -28,8 +28,9 @@ int main()
         cin >> a[i];
     }
     bubblesort(n, a);
+    cout <<"sorted array :\n";
     for (int j = 0; j < n; j++)
     {
-        cout << a[j];
+        cout << a[j]<<" ";
     }
 }

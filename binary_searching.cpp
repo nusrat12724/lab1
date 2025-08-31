@@ -10,9 +10,12 @@ int binarySearch(int a[], int n, int num) {
 
         if (a[mid] == num) {
             return mid;  // Element found
-        } else if (a[mid] < num) {
+        } 
+        else if (a[mid] < num) {
             l = mid + 1;
-        } else {
+        } 
+        else
+         {
             r = mid - 1;
         }
     }
